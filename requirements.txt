@@ -1,0 +1,17 @@
+numpy
+pandas
+pyarrow
+geopandas
+rasterio
+shapely
+scikit-learn
+xgboost
+shap
+matplotlib
+seaborn
+joblib
+streamlit
+folium
+streamlit-folium
+plotly
+jupyter

@@ -179,3 +179,15 @@ cython_debug/
 #  refer to https://docs.cursor.com/context/ignore-files
 .cursorignore
 .cursorindexingignore
+
+# Large raw GIS & local environment files
+data/raw/
+*.tif
+*.tiff
+*.shp
+*.dbf
+*.shx
+*.prj
+.venv/
+
+data/processed/

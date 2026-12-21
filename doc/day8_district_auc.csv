@@ -1,0 +1,8 @@
+district,n_samples,day6_baseline_auc,upgraded_auc,auc_gain
+Kandy District,2214,0.7787,0.8589,0.0802
+Nuwara Eliya District,1728,0.7886,0.8439,0.0554
+Badulla District,2882,0.843,0.8974,0.0544
+Matale District,830,0.8689,0.9094,0.0405
+Monaragala District,64,0.957,0.9775,0.0205
+Kegalle District,350,0.7987,0.812,0.0132
+Kurunegala District,356,0.968,0.9792,0.0112

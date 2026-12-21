@@ -1,0 +1,8 @@
+district,valid_cells,area_sqkm_est,mean_prob,p90_prob,pct_low,pct_moderate,pct_high,pct_very_high,high_plus_sqkm_est
+Kegalle District,48976,1662.1,0.4068,0.7503,31.04,37.9,21.03,10.03,516.3
+Nuwara Eliya District,51031,1732.3,0.395,0.757,34.01,36.51,19.07,10.42,510.7
+Kandy District,56972,1932.7,0.3948,0.7513,34.35,36.23,19.34,10.08,568.6
+Badulla District,84689,2874.2,0.3445,0.7362,49.69,24.89,16.17,9.25,731.0
+Matale District,60850,2062.5,0.2991,0.6789,59.24,21.52,12.15,7.09,397.0
+Monaragala District,169601,5759.4,0.2005,0.4247,82.99,8.98,5.19,2.83,461.9
+Kurunegala District,144564,4899.9,0.1658,0.2252,91.45,4.91,2.25,1.39,178.3

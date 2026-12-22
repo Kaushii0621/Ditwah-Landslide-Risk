@@ -1,0 +1,8 @@
+district,n_samples,auc_terrain_only_23,auc_static_32,auc_full_35,diff_static_vs_t23,diff_full_vs_t23
+Monaragala District,64,0.9766,0.9775,0.9893,0.001,0.0127
+Kurunegala District,356,0.9811,0.9816,0.9811,0.0005,-0.0
+Badulla District,2882,0.8977,0.904,0.9193,0.0063,0.0217
+Matale District,830,0.909,0.9031,0.9148,-0.0059,0.0058
+Nuwara Eliya District,1728,0.8418,0.8414,0.873,-0.0003,0.0313
+Kandy District,2214,0.8535,0.862,0.8718,0.0084,0.0183
+Kegalle District,350,0.8131,0.8017,0.8133,-0.0113,0.0002

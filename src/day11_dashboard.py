@@ -272,14 +272,14 @@ def legend_html(is_diff):
 def discover_maps():
     """Find available GeoTIFF risk maps inside data/processed/ automatically."""
     found = {}
-    if DAY9_TIF.exists():
-        found["Day 9 Upgraded (23 Multi-Scale Features)"] = ("prob", DAY9_TIF)
-    if DAY7_TIF.exists():
-        found["Day 7 Baseline (6 Base Features)"] = ("prob", DAY7_TIF)
-
-    # Automatically include any future Day 10 GeoTIFF risk map if added later
-    for p in sorted(PROC_DIR.glob("day10*risk*.tif")):
-        found[f"Day 10 ({p.stem})"] = ("prob", p)
+    for label, p in [
+        ("Day 12 Full (+ Ditwah Rainfall, 35 feats)", PROC_DIR / "day12_full_risk_prob_map.tif"),
+        ("Day 12 Static (Terrain + OSM + LULC, 32 feats)", PROC_DIR / "day12_static_risk_prob_map.tif"),
+        ("Day 9 Upgraded (23 Multi-Scale Features)", DAY9_TIF),
+        ("Day 7 Baseline (6 Base Features)", DAY7_TIF),
+    ]:
+        if p.exists():
+            found[label] = ("prob", p)
 
     if DAY9_TIF.exists() and DAY7_TIF.exists():
         found["Comparison: Day 9 − Day 7 (Difference)"] = ("diff", DAY9_TIF)

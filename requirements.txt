@@ -1,17 +1,14 @@
-numpy
-pandas
-pyarrow
-geopandas
-rasterio
-shapely
-scikit-learn
-xgboost
-shap
-matplotlib
-seaborn
-joblib
-streamlit
-folium
-streamlit-folium
-plotly
-jupyter
+numpy>=1.24
+pandas>=2.0
+geopandas>=0.14
+shapely>=2.0
+rasterio>=1.3
+scikit-learn>=1.3
+joblib>=1.3
+matplotlib>=3.7
+pillow>=10.0
+streamlit>=1.30
+folium>=0.15
+streamlit-folium>=0.18
+# Optional gradient boosting booster (auto-detected in src/day10_extract_and_train.py):
+# xgboost>=2.0
